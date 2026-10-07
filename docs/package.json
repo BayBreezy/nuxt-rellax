@@ -21,10 +21,13 @@
   "devDependencies": {
     "@antfu/ni": "latest",
     "@types/node": "latest",
-    "node-gyp": "^11.4.2",
-    "nuxt": "^4.5.2",
-    "typescript": "^6",
+    "node-gyp": "^11.5.0",
+    "nuxt": "^4.6.0",
+    "typescript": "^6.0.3",
     "vue": "latest"
+  },
+  "overrides": {
+    "mdast-util-to-markdown": "2.1.2"
   },
   "trustedDependencies": [
     "@morev/vue-transitions",
