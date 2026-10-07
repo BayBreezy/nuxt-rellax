@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.0.21
+
+[compare changes](https://github.com/BayBreezy/nuxt-rellax/compare/v0.0.20...v0.0.21)
+
+### 🏡 Chore
+
+- **release:** V0.0.20 ([c30ef6c](https://github.com/BayBreezy/nuxt-rellax/commit/c30ef6c))
+- Bump deps ([9c34d53](https://github.com/BayBreezy/nuxt-rellax/commit/9c34d53))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.0.20
 
 [compare changes](https://github.com/BayBreezy/nuxt-rellax/compare/v0.0.19...v0.0.20)
