@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.0.22
+
+[compare changes](https://github.com/BayBreezy/nuxt-rellax/compare/v0.0.21...v0.0.22)
+
+### 💅 Refactors
+
+- **devtools:** Register docs tab via onDevtoolsReady docks API ([807f0ca](https://github.com/BayBreezy/nuxt-rellax/commit/807f0ca))
+
+### 🏡 Chore
+
+- **release:** V0.0.21 ([8b0ad06](https://github.com/BayBreezy/nuxt-rellax/commit/8b0ad06))
+- **docs:** Update dependencies ([4b2dc5e](https://github.com/BayBreezy/nuxt-rellax/commit/4b2dc5e))
+- Use bun 1.4.5 for netlify and packageManager ([1417606](https://github.com/BayBreezy/nuxt-rellax/commit/1417606))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.0.21
 
 [compare changes](https://github.com/BayBreezy/nuxt-rellax/compare/v0.0.20...v0.0.21)
