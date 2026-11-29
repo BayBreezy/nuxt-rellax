@@ -1,4 +1,4 @@
-import { addCustomTab } from "@nuxt/devtools-kit";
+import { NUXT_DEVTOOLS_GROUP_ID, onDevtoolsReady } from "@nuxt/devtools-kit";
 import { addComponent, addImports, addPlugin, createResolver, defineNuxtModule } from "@nuxt/kit";
 import type { RellaxOptions } from "rellax";
 
@@ -72,15 +72,18 @@ export default defineNuxtModule<ModuleOptions>({
       filePath: resolve("./runtime/components/RellaxElement.vue"),
     });
 
-    // DevTools tab
-    addCustomTab({
-      name,
-      title: "Rellax Docs",
-      icon: "arcticons:o-relax",
-      view: {
+    // DevTools dock entry. `devtools:ready` is only fired by Nuxt DevTools v4+,
+    // so the tab no longer appears with DevTools v3.
+    onDevtoolsReady((ctx) => {
+      ctx.docks.register({
+        id: name,
         type: "iframe",
-        src: "https://dixonandmoe.com/rellax/",
-      },
+        title: "Rellax Docs",
+        icon: "arcticons:o-relax",
+        url: "https://dixonandmoe.com/rellax/",
+        groupId: NUXT_DEVTOOLS_GROUP_ID,
+        category: "documentation",
+      });
     });
   },
 });
