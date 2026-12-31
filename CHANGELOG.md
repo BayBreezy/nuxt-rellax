@@ -1,5 +1,25 @@
 # Changelog
 
+## v0.0.23
+
+[compare changes](https://github.com/BayBreezy/nuxt-rellax/compare/v0.0.22...v0.0.23)
+
+### 🩹 Fixes
+
+- Stop RellaxElement overriding defaults and disabling vertical scrolling ([81bdc09](https://github.com/BayBreezy/nuxt-rellax/commit/81bdc09))
+
+### 🏡 Chore
+
+- **docs:** Update dependencies ([9c024c4](https://github.com/BayBreezy/nuxt-rellax/commit/9c024c4))
+
+### 🤖 CI
+
+- Publish from tags with trusted publishing and fix Dependabot for Bun ([a267d01](https://github.com/BayBreezy/nuxt-rellax/commit/a267d01))
+
+### ❤️ Contributors
+
+- Behon Baker ([@BayBreezy](https://github.com/BayBreezy))
+
 ## v0.0.22
 
 [compare changes](https://github.com/BayBreezy/nuxt-rellax/compare/v0.0.21...v0.0.22)
