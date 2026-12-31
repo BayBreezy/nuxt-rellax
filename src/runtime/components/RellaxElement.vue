@@ -20,24 +20,29 @@
       intersectionThreshold?: number;
       intersectionRootMargin?: string;
     }>(),
-    { tag: "div" },
+    // Vue casts an absent boolean prop to `false`, which would turn off Rellax's `vertical`.
+    {
+      tag: "div",
+      center: undefined,
+      relativeToWrapper: undefined,
+      round: undefined,
+      vertical: undefined,
+      horizontal: undefined,
+      observeIntersection: undefined,
+    },
   );
 
   const elRef = useTemplateRef<HTMLElement>("el");
 
-  const { instance, refresh, destroy, reinitialize } = useRellax(elRef, () => ({
-    speed: props.speed,
-    center: props.center,
-    wrapper: props.wrapper,
-    relativeToWrapper: props.relativeToWrapper,
-    round: props.round,
-    vertical: props.vertical,
-    horizontal: props.horizontal,
-    zindex: props.zindex,
-    observeIntersection: props.observeIntersection,
-    intersectionThreshold: props.intersectionThreshold,
-    intersectionRootMargin: props.intersectionRootMargin,
-  }));
+  // Unset props are left out so they don't override the module or Rellax defaults.
+  const resolveProps = () => {
+    const { tag: _tag, ...rellaxProps } = props;
+    return Object.fromEntries(
+      Object.entries(rellaxProps).filter(([, value]) => value !== undefined),
+    );
+  };
+
+  const { instance, refresh, destroy, reinitialize } = useRellax(elRef, resolveProps);
 
   // Reinitialize when any Rellax option prop changes
   watch(
