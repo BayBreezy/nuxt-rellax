@@ -35,7 +35,7 @@
     "netlify": "bun install --frozen-lockfile && bun run dev:prepare && bun run prepack && bun install --frozen-lockfile --cwd docs && bun run --cwd docs build",
     "prepack": "nuxt-module-build build",
     "prepare": "husky",
-    "release": "nr test && nr prepack && changelogen --release && npm publish && git push --follow-tags",
+    "release": "nr test && nr prepack && changelogen --release && git push --follow-tags",
     "test": "vitest run",
     "test:watch": "vitest watch"
   },
